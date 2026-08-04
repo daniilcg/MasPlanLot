@@ -30,4 +30,6 @@ site/
 
 Загрузите содержимое папки `site/` на любой статический хостинг (GitHub Pages, Netlify, nginx).
 
+Публичный домен: **https://mplcrm.com** (GitHub Pages + DNS Spaceship).
+
 CRM приложение: `npm run dev` → http://localhost:3000 → сразу `/login`
