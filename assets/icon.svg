@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="MasPlanLot">
+  <rect width="512" height="512" rx="112" fill="#0F2E2B"/>
+  <!-- Geometric M: left facet (dark) -->
+  <polygon points="96,400 96,168 168,168 256,320 256,400 200,400 200,300 168,248 168,400" fill="#0A1F1C"/>
+  <polygon points="112,152 184,152 256,288 256,360 200,260 168,208 168,152" fill="#145C45"/>
+  <!-- Right facet (bright green) -->
+  <polygon points="256,400 256,320 344,168 416,168 416,400 360,400 360,248 312,320 312,400" fill="#1D8954"/>
+  <polygon points="256,288 344,152 416,152 416,220 360,220 328,168 256,288" fill="#34B874"/>
+  <!-- Diagonal path accent -->
+  <path d="M148 236 C210 188 270 168 340 168 C370 168 396 176 416 188 C380 196 348 200 316 200 C260 200 210 216 172 248 Z" fill="#A7F3D0"/>
+</svg>
