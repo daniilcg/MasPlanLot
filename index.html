@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="MasPlanLot CRM вЂ” СЃРёСЃС‚РµРјР° СѓРїСЂР°РІР»РµРЅРёСЏ РїСЂРѕРґР°Р¶Р°РјРё Р·РµРјРµР»СЊРЅС‹С… СѓС‡Р°СЃС‚РєРѕРІ Рё РєРѕС‚С‚РµРґР¶РЅС‹С… РїРѕСЃС‘Р»РєРѕРІ. РљР°СЂС‚Р° Р»РѕС‚РѕРІ, CRM, РІРёС‚СЂРёРЅР°. 14 РґРЅРµР№ Р±РµСЃРїР»Р°С‚РЅРѕ.">
-  <title>MasPlanLot вЂ” CRM РґР»СЏ РїСЂРѕРґР°Р¶Рё СѓС‡Р°СЃС‚РєРѕРІ</title>
+  <meta name="description" content="MasPlanLot CRM — система управления продажами земельных участков и коттеджных посёлков. Карта лотов, CRM, витрина. 14 дней бесплатно.">
+  <title>MasPlanLot — CRM для продажи участков</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=55">
+  <link rel="stylesheet" href="css/styles.css?v=055">
 </head>
 <body>
 
@@ -20,10 +20,10 @@
         <span>MasPlanLot</span>
       </a>
       <nav class="nav">
-        <a href="#solution" data-i18n="navSolution">Р’РѕР·РјРѕР¶РЅРѕСЃС‚Рё</a>
-        <a href="#get" data-i18n="navGet">РўР°СЂРёС„</a>
-        <a href="#reviews" data-i18n="navReviews">РћС‚Р·С‹РІС‹</a>
-        <a href="#support" data-i18n="navSupport">РџРѕРґРґРµСЂР¶РєР°</a>
+        <a href="#solution" data-i18n="navSolution">Возможности</a>
+        <a href="#get" data-i18n="navGet">Тариф</a>
+        <a href="#reviews" data-i18n="navReviews">Отзывы</a>
+        <a href="#support" data-i18n="navSupport">Поддержка</a>
       </nav>
       <div class="header__actions">
         <select id="siteLang" class="lang-select" aria-label="Language">
@@ -31,24 +31,24 @@
           <option value="en">EN</option>
           <option value="sr">SR</option>
         </select>
-        <a href="#" class="btn btn--ghost header__login" data-app-link="/login" data-i18n="navLogin" hidden>Р’РѕР№С‚Рё</a>
-        <a href="#get" class="btn btn--primary" data-i18n="trial">14 РґРЅРµР№ Р±РµСЃРїР»Р°С‚РЅРѕ</a>
-        <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria="menuOpen" aria-label="РњРµРЅСЋ">в°</button>
+        <a href="#" class="btn btn--ghost header__login" data-app-link="/login" data-i18n="navLogin" hidden>Войти</a>
+        <a href="#get" class="btn btn--primary" data-i18n="trial">14 дней бесплатно</a>
+        <button type="button" class="menu-toggle" id="menuToggle" data-i18n-aria="menuOpen" aria-label="Меню">☰</button>
       </div>
     </div>
   </header>
 
   <div class="mobile-nav" id="mobileNav" aria-hidden="true">
     <div class="mobile-nav__panel glass">
-      <button type="button" id="menuClose" data-i18n-aria="menuClose" aria-label="Р—Р°РєСЂС‹С‚СЊ">вњ•</button>
+      <button type="button" id="menuClose" data-i18n-aria="menuClose" aria-label="Закрыть">✕</button>
       <nav>
-        <a href="#solution" data-i18n="navSolution">Р’РѕР·РјРѕР¶РЅРѕСЃС‚Рё</a>
-        <a href="#get" data-i18n="navGet">РўР°СЂРёС„</a>
-        <a href="#reviews" data-i18n="navReviews">РћС‚Р·С‹РІС‹</a>
-        <a href="#support" data-i18n="navSupport">РџРѕРґРґРµСЂР¶РєР°</a>
-        <a href="#" data-app-link="/login" data-i18n="navLogin" hidden>Р’РѕР№С‚Рё</a>
+        <a href="#solution" data-i18n="navSolution">Возможности</a>
+        <a href="#get" data-i18n="navGet">Тариф</a>
+        <a href="#reviews" data-i18n="navReviews">Отзывы</a>
+        <a href="#support" data-i18n="navSupport">Поддержка</a>
+        <a href="#" data-app-link="/login" data-i18n="navLogin" hidden>Войти</a>
       </nav>
-      <a href="#get" class="btn btn--primary btn--block" data-i18n="trial">14 РґРЅРµР№ Р±РµСЃРїР»Р°С‚РЅРѕ</a>
+      <a href="#get" class="btn btn--primary btn--block" data-i18n="trial">14 дней бесплатно</a>
     </div>
   </div>
 
@@ -57,37 +57,37 @@
       <div class="hero__glow" aria-hidden="true"></div>
       <div class="container hero__inner">
         <div class="hero__text">
-          <p class="hero__eyebrow" data-i18n="heroEyebrow">Р”Р»СЏ РґРµРІРµР»РѕРїРµСЂРѕРІ Рё Р·Р°СЃС‚СЂРѕР№С‰РёРєРѕРІ</p>
-          <h1 data-i18n-html="heroTitle">РџСЂРѕРґР°Р¶Рё СѓС‡Р°СЃС‚РєРѕРІ<br>РїРѕРґ РїРѕР»РЅС‹Рј РєРѕРЅС‚СЂРѕР»РµРј</h1>
-          <p data-i18n="heroSub">MasPlanLot CRM РѕР±СЉРµРґРёРЅСЏРµС‚ РіРµРЅРїР»Р°РЅ, РєР»РёРµРЅС‚СЃРєСѓСЋ Р±Р°Р·Сѓ Рё СЃРґРµР»РєРё РІ РѕРґРЅРѕР№ СЃРёСЃС‚РµРјРµ. Р СѓРєРѕРІРѕРґРёС‚РµР»СЊ РІРёРґРёС‚ СЃС‚Р°С‚СѓСЃ РєР°Р¶РґРѕРіРѕ Р»РѕС‚Р° Рё Р·Р°РіСЂСѓР·РєСѓ РјРµРЅРµРґР¶РµСЂРѕРІ вЂ” Р±РµР· Excel, PDF Рё С…Р°РѕСЃР° РІ РјРµСЃСЃРµРЅРґР¶РµСЂР°С….</p>
+          <p class="hero__eyebrow" data-i18n="heroEyebrow">Для девелоперов и застройщиков</p>
+          <h1 data-i18n-html="heroTitle">Продажи участков<br>под полным контролем</h1>
+          <p data-i18n="heroSub">MasPlanLot CRM объединяет генплан, клиентскую базу и сделки в одной системе. Руководитель видит статус каждого лота и загрузку менеджеров — без Excel, PDF и хаоса в мессенджерах.</p>
           <div class="hero__cta">
-            <a href="#get" class="btn btn--primary btn--lg" data-i18n="heroCta">РќР°С‡Р°С‚СЊ Р±РµСЃРїР»Р°С‚РЅС‹Р№ РїРµСЂРёРѕРґ</a>
+            <a href="#get" class="btn btn--primary btn--lg" data-i18n="heroCta">Начать бесплатный период</a>
           </div>
         </div>
-        <div class="hero__gallery glass" id="heroGallery" aria-roledescription="carousel" data-i18n-aria="galleryLabel" aria-label="РРЅС‚РµСЂС„РµР№СЃ MasPlanLot CRM">
+        <div class="hero__gallery glass" id="heroGallery" aria-roledescription="carousel" data-i18n-aria="galleryLabel" aria-label="Интерфейс MasPlanLot CRM">
           <div class="hero__slides">
             <figure class="hero__slide is-active">
-              <img src="assets/img/MasPlanLot_CRM_swKCrYgi2p.png" alt="Р“РµРЅРїР»Р°РЅ РїСЂРѕРµРєС‚Р° РІ MasPlanLot CRM" width="1200" height="750">
-              <figcaption class="hero__caption glass" data-i18n="galleryPlan">Р“РµРЅРїР»Р°РЅ Рё СЃС‚Р°С‚СѓСЃС‹ РѕР±СЉРµРєС‚РѕРІ</figcaption>
+              <img src="assets/img/MasPlanLot_CRM_swKCrYgi2p.png" alt="Генплан проекта в MasPlanLot CRM" width="1200" height="750">
+              <figcaption class="hero__caption glass" data-i18n="galleryPlan">Генплан и статусы объектов</figcaption>
             </figure>
             <figure class="hero__slide">
-              <img src="assets/img/MasPlanLot_CRM_poRYJNlVl6.png" alt="Р Р°Р±РѕС‡РµРµ РјРµСЃС‚Рѕ РјРµРЅРµРґР¶РµСЂР° MasPlanLot CRM" width="1200" height="750" loading="lazy">
-              <figcaption class="hero__caption glass" data-i18n="galleryCrm">CRM Рё РєРѕРЅС‚СЂРѕР»СЊ РїСЂРѕРґР°Р¶</figcaption>
+              <img src="assets/img/MasPlanLot_CRM_poRYJNlVl6.png" alt="Рабочее место менеджера MasPlanLot CRM" width="1200" height="750" loading="lazy">
+              <figcaption class="hero__caption glass" data-i18n="galleryCrm">CRM и контроль продаж</figcaption>
             </figure>
             <figure class="hero__slide">
-              <img src="assets/img/MasPlanLot_CRM_5R6Hc4a8ne.png" alt="РЈРїСЂР°РІР»РµРЅРёРµ РѕР±СЉРµРєС‚Р°РјРё РЅР° РіРµРЅРїР»Р°РЅРµ" width="1200" height="750" loading="lazy">
-              <figcaption class="hero__caption glass" data-i18n="galleryObjects">РЈРїСЂР°РІР»РµРЅРёРµ РѕР±СЉРµРєС‚Р°РјРё</figcaption>
+              <img src="assets/img/MasPlanLot_CRM_5R6Hc4a8ne.png" alt="Управление объектами на генплане" width="1200" height="750" loading="lazy">
+              <figcaption class="hero__caption glass" data-i18n="galleryObjects">Управление объектами</figcaption>
             </figure>
             <figure class="hero__slide">
-              <img src="assets/img/MasPlanLot_CRM_xDuQqeszTj.jpg" alt="РЎРїСѓС‚РЅРёРєРѕРІР°СЏ Рё РєР°РґР°СЃС‚СЂРѕРІР°СЏ РєР°СЂС‚Р°" width="1200" height="675" loading="lazy">
-              <figcaption class="hero__caption glass" data-i18n="galleryMap">РљР°СЂС‚Р° Рё РєР°РґР°СЃС‚СЂРѕРІС‹Рµ СЃР»РѕРё</figcaption>
+              <img src="assets/img/MasPlanLot_CRM_xDuQqeszTj.jpg" alt="Спутниковая и кадастровая карта" width="1200" height="675" loading="lazy">
+              <figcaption class="hero__caption glass" data-i18n="galleryMap">Карта и кадастровые слои</figcaption>
             </figure>
           </div>
-          <div class="hero__dots" role="tablist" data-i18n-aria="galleryNavigation" aria-label="РќР°РІРёРіР°С†РёСЏ РїРѕ РіР°Р»РµСЂРµРµ">
-            <button type="button" class="hero__dot is-active" data-slide="0" role="tab" aria-selected="true" data-i18n-aria="gallerySlide1" aria-label="Р“РµРЅРїР»Р°РЅ"></button>
+          <div class="hero__dots" role="tablist" data-i18n-aria="galleryNavigation" aria-label="Навигация по галерее">
+            <button type="button" class="hero__dot is-active" data-slide="0" role="tab" aria-selected="true" data-i18n-aria="gallerySlide1" aria-label="Генплан"></button>
             <button type="button" class="hero__dot" data-slide="1" role="tab" aria-selected="false" data-i18n-aria="gallerySlide2" aria-label="CRM"></button>
-            <button type="button" class="hero__dot" data-slide="2" role="tab" aria-selected="false" data-i18n-aria="gallerySlide3" aria-label="РћР±СЉРµРєС‚С‹"></button>
-            <button type="button" class="hero__dot" data-slide="3" role="tab" aria-selected="false" data-i18n-aria="gallerySlide4" aria-label="РљР°СЂС‚Р°"></button>
+            <button type="button" class="hero__dot" data-slide="2" role="tab" aria-selected="false" data-i18n-aria="gallerySlide3" aria-label="Объекты"></button>
+            <button type="button" class="hero__dot" data-slide="3" role="tab" aria-selected="false" data-i18n-aria="gallerySlide4" aria-label="Карта"></button>
           </div>
         </div>
       </div>
@@ -96,35 +96,35 @@
     <section class="section" id="solution">
       <div class="container">
         <div class="section__head section__head--center">
-          <h2 class="section__title" data-i18n="usesTitle">Р•РґРёРЅР°СЏ СЃРёСЃС‚РµРјР° РґР»СЏ РѕС‚РґРµР»Р° РїСЂРѕРґР°Р¶</h2>
-          <p class="section__sub" data-i18n="usesIntro">РџР»Р°С‚С„РѕСЂРјР° РґР»СЏ РєРѕРјРїР°РЅРёР№, РєРѕС‚РѕСЂС‹Рµ РїСЂРѕРґР°СЋС‚ Р·РµРјРµР»СЊРЅС‹Рµ СѓС‡Р°СЃС‚РєРё Рё РєРѕС‚С‚РµРґР¶РЅС‹Рµ РїРѕСЃС‘Р»РєРё. РљР°Р¶РґС‹Р№ Р»РѕС‚ РЅР° РєР°СЂС‚Рµ вЂ” СЃРѕ СЃС‚Р°С‚СѓСЃРѕРј, С†РµРЅРѕР№ Рё РёСЃС‚РѕСЂРёРµР№ СЂР°Р±РѕС‚С‹ СЃ РєР»РёРµРЅС‚РѕРј. РљРѕРјР°РЅРґР° СЂР°Р±РѕС‚Р°РµС‚ СЃРёРЅС…СЂРѕРЅРЅРѕ, РґР°РЅРЅС‹Рµ СЃРѕС…СЂР°РЅСЏСЋС‚СЃСЏ РІ РѕР±Р»Р°РєРµ.</p>
+          <h2 class="section__title" data-i18n="usesTitle">Единая система для отдела продаж</h2>
+          <p class="section__sub" data-i18n="usesIntro">Платформа для компаний, которые продают земельные участки и коттеджные посёлки. Каждый лот на карте — со статусом, ценой и историей работы с клиентом. Команда работает синхронно, данные сохраняются в облаке.</p>
         </div>
 
         <ul class="pill-row">
-          <li class="pill glass" data-i18n="usesAudience1">Р”РµРІРµР»РѕРїРµСЂС‹ РїРѕСЃС‘Р»РєРѕРІ</li>
-          <li class="pill glass" data-i18n="usesAudience2">Р—РµРјРµР»СЊРЅС‹Рµ С…РѕР»РґРёРЅРіРё</li>
-          <li class="pill glass" data-i18n="usesAudience3">РћС‚РґРµР»С‹ РїСЂРѕРґР°Р¶ Р·Р°РіРѕСЂРѕРґРЅРѕР№ РЅРµРґРІРёР¶РёРјРѕСЃС‚Рё</li>
+          <li class="pill glass" data-i18n="usesAudience1">Девелоперы посёлков</li>
+          <li class="pill glass" data-i18n="usesAudience2">Земельные холдинги</li>
+          <li class="pill glass" data-i18n="usesAudience3">Отделы продаж загородной недвижимости</li>
         </ul>
 
         <ul class="feature-grid">
-          <li class="feature-card glass" data-i18n-html="usesTask1"><strong>РљР°СЂС‚Р° Р»РѕС‚РѕРІ</strong><span>РЎРІРѕР±РѕРґРµРЅ, Р±СЂРѕРЅСЊ, РїСЂРѕРґР°РЅ вЂ” РЅРѕРјРµСЂ, РїР»РѕС‰Р°РґСЊ Рё С†РµРЅР° РЅР° РіРµРЅРїР»Р°РЅРµ</span></li>
-          <li class="feature-card glass" data-i18n-html="usesTask2"><strong>CRM Рё СЃРґРµР»РєРё</strong><span>РљР»РёРµРЅС‚С‹, Р·РІРѕРЅРєРё, СЃС‡РµС‚Р°, Р·Р°РґР°С‡Рё Рё РєРѕРЅС‚СЂРѕР»СЊ РјРµРЅРµРґР¶РµСЂРѕРІ</span></li>
-          <li class="feature-card glass" data-i18n-html="usesTask3"><strong>РџРѕРґР±РѕСЂ СѓС‡Р°СЃС‚РєРѕРІ</strong><span>РђРІС‚РѕРјР°С‚РёС‡РµСЃРєРёР№ РѕС‚Р±РѕСЂ Р»РѕС‚РѕРІ РїРѕРґ Р±СЋРґР¶РµС‚ Рё РїР»РѕС‰Р°РґСЊ РєР»РёРµРЅС‚Р°</span></li>
-          <li class="feature-card glass" data-i18n-html="usesTask4"><strong>Р’РёС‚СЂРёРЅР° РїРѕСЃС‘Р»РєР°</strong><span>РџСЂРµР·РµРЅС‚Р°С†РёСЏ РїСЂРѕРµРєС‚Р° РїРѕРєСѓРїР°С‚РµР»СЏРј, Р·Р°СЏРІРєРё СЃСЂР°Р·Сѓ РІ СЃРёСЃС‚РµРјСѓ</span></li>
-          <li class="feature-card glass" data-i18n-html="usesTask5"><strong>РџСѓР±Р»РёРєР°С†РёСЏ РѕР±СЉСЏРІР»РµРЅРёР№</strong><span>Р’С‹РіСЂСѓР·РєР° Р»РѕС‚РѕРІ РЅР° Avito Рё РґСЂСѓРіРёРµ РїР»РѕС‰Р°РґРєРё РѕРґРЅРёРј С„Р°Р№Р»РѕРј</span></li>
-          <li class="feature-card glass" data-i18n-html="usesTask6"><strong>РљРѕРјР°РЅРґР° Рё СѓС‡С‘С‚</strong><span>Р РѕР»Рё РґРѕСЃС‚СѓРїР°, РёРјРїРѕСЂС‚ РёР· Excel Рё 1РЎ, Р±РµР· РѕРіСЂР°РЅРёС‡РµРЅРёСЏ РїСЂРѕРµРєС‚РѕРІ</span></li>
+          <li class="feature-card glass" data-i18n-html="usesTask1"><strong>Карта лотов</strong><span>Свободен, бронь, продан — номер, площадь и цена на генплане</span></li>
+          <li class="feature-card glass" data-i18n-html="usesTask2"><strong>CRM и сделки</strong><span>Клиенты, звонки, счета, задачи и контроль менеджеров</span></li>
+          <li class="feature-card glass" data-i18n-html="usesTask3"><strong>Подбор участков</strong><span>Автоматический отбор лотов под бюджет и площадь клиента</span></li>
+          <li class="feature-card glass" data-i18n-html="usesTask4"><strong>Витрина посёлка</strong><span>Презентация проекта покупателям, заявки сразу в систему</span></li>
+          <li class="feature-card glass" data-i18n-html="usesTask5"><strong>Публикация объявлений</strong><span>Выгрузка лотов на Avito и другие площадки одним файлом</span></li>
+          <li class="feature-card glass" data-i18n-html="usesTask6"><strong>Команда и учёт</strong><span>Роли доступа, импорт из Excel и 1С, без ограничения проектов</span></li>
         </ul>
       </div>
     </section>
 
     <section class="section section--soft">
       <div class="container">
-        <h2 class="section__title section__title--center" data-i18n="whyTitle">РџСЂРµРёРјСѓС‰РµСЃС‚РІР° РґР»СЏ Р±РёР·РЅРµСЃР°</h2>
+        <h2 class="section__title section__title--center" data-i18n="whyTitle">Преимущества для бизнеса</h2>
         <ul class="benefits">
-          <li class="benefit glass" data-i18n-html="why1"><strong>РџСЂРѕР·СЂР°С‡РЅРѕСЃС‚СЊ РїСЂРѕРґР°Р¶</strong><span>РЈС‡Р°СЃС‚РѕРє, РєР»РёРµРЅС‚ Рё СЌС‚Р°Рї СЃРґРµР»РєРё СЃРІСЏР·Р°РЅС‹ вЂ” СЂСѓРєРѕРІРѕРґРёС‚РµР»СЊ РІРёРґРёС‚ РєР°СЂС‚РёРЅСѓ С†РµР»РёРєРѕРј</span></li>
-          <li class="benefit glass" data-i18n-html="why2"><strong>РЎРїРµС†РёР°Р»РёР·Р°С†РёСЏ РЅР° Р·РµРјР»Рµ</strong><span>Р“РµРЅРїР»Р°РЅ, РєР°РґР°СЃС‚СЂ, Р»РѕС‚С‹ вЂ” РЅРµ СѓРЅРёРІРµСЂСЃР°Р»СЊРЅР°СЏ CRM В«РґР»СЏ РІСЃРµРіРѕВ»</span></li>
-          <li class="benefit glass" data-i18n-html="why3"><strong>РњРµРЅСЊС€Рµ РїРѕС‚РµСЂСЊ</strong><span>РњРµРЅРµРґР¶РµСЂС‹ РЅРµ С‚РµСЂСЏСЋС‚ Р»РѕС‚С‹ Рё РєР»РёРµРЅС‚РѕРІ РјРµР¶РґСѓ С‚Р°Р±Р»РёС†Р°РјРё Рё С‡Р°С‚Р°РјРё</span></li>
-          <li class="benefit glass" data-i18n-html="why4"><strong>РќР°РґС‘Р¶РЅР°СЏ СЂР°Р±РѕС‚Р°</strong><span>Windows, РѕР±Р»Р°С‡РЅР°СЏ СЃРёРЅС…СЂРѕРЅРёР·Р°С†РёСЏ, РѕС„Р»Р°Р№РЅ-РґРѕСЃС‚СѓРї</span></li>
+          <li class="benefit glass" data-i18n-html="why1"><strong>Прозрачность продаж</strong><span>Участок, клиент и этап сделки связаны — руководитель видит картину целиком</span></li>
+          <li class="benefit glass" data-i18n-html="why2"><strong>Специализация на земле</strong><span>Генплан, кадастр, лоты — не универсальная CRM «для всего»</span></li>
+          <li class="benefit glass" data-i18n-html="why3"><strong>Меньше потерь</strong><span>Менеджеры не теряют лоты и клиентов между таблицами и чатами</span></li>
+          <li class="benefit glass" data-i18n-html="why4"><strong>Надёжная работа</strong><span>Windows, облачная синхронизация, офлайн-доступ</span></li>
         </ul>
       </div>
     </section>
@@ -132,8 +132,8 @@
     <section class="section" id="get">
       <div class="container">
         <div class="section__head section__head--center">
-          <h2 class="section__title" data-i18n="getTitle">РўР°СЂРёС„</h2>
-          <p class="section__sub" data-i18n="getSub">14 РґРЅРµР№ Р±РµСЃРїР»Р°С‚РЅРѕ В· РїРѕР»РЅС‹Р№ РґРѕСЃС‚СѓРї В· Р±РµР· Р»РёРјРёС‚Р° РїСЂРѕРµРєС‚РѕРІ Рё РїРѕР»СЊР·РѕРІР°С‚РµР»РµР№</p>
+          <h2 class="section__title" data-i18n="getTitle">Тариф</h2>
+          <p class="section__sub" data-i18n="getSub">14 дней бесплатно · полный доступ · без лимита проектов и пользователей</p>
         </div>
 
         <article class="pricing-card glass">
@@ -142,76 +142,76 @@
               <img src="assets/icon.svg" alt="" width="44" height="44">
               <div>
                 <h3>MasPlanLot CRM</h3>
-                <p class="pricing-card__badge" data-i18n="getTrialBadge">14 РґРЅРµР№ Р±РµСЃРїР»Р°С‚РЅРѕ</p>
+                <p class="pricing-card__badge" data-i18n="getTrialBadge">14 дней бесплатно</p>
               </div>
             </div>
             <div class="pricing-card__price">
               <div class="billing-toggle" id="billingToggle" hidden role="group" aria-label="Billing period">
-                <button type="button" class="billing-toggle__btn is-active" data-period="month" data-i18n="billingMonth">РњРµСЃСЏС†</button>
-                <button type="button" class="billing-toggle__btn" data-period="year" data-i18n="billingYear">Р“РѕРґ</button>
+                <button type="button" class="billing-toggle__btn is-active" data-period="month" data-i18n="billingMonth">Месяц</button>
+                <button type="button" class="billing-toggle__btn" data-period="year" data-i18n="billingYear">Год</button>
               </div>
-              <p class="pricing-card__amount" data-price="crm-month">7 900 в‚Ѕ/РјРµСЃ</p>
-              <p class="pricing-card__year" data-price="crm-year">79 000 в‚Ѕ/РіРѕРґ</p>
+              <p class="pricing-card__amount" data-price="crm-month">7 900 ₽/мес</p>
+              <p class="pricing-card__year" data-price="crm-year">79 000 ₽/год</p>
             </div>
           </div>
 
-          <p class="pricing-card__lead" data-i18n="getLead">РћРґРЅР° РїРѕРґРїРёСЃРєР° РѕС‚РєСЂС‹РІР°РµС‚ РІСЃРµ С„СѓРЅРєС†РёРё. РћРїР»Р°С‚РёС‚Рµ РѕРЅР»Р°Р№РЅ РёР»Рё РЅР°С‡РЅРёС‚Рµ СЃ РїСЂРѕР±РЅРѕРіРѕ РїРµСЂРёРѕРґР°.</p>
+          <p class="pricing-card__lead" data-i18n="getLead">Одна подписка открывает все функции. Оплатите онлайн или начните с пробного периода.</p>
 
           <div class="pricing-card__block">
-            <p class="pricing-card__label" data-i18n="getPayLabel">РћРїР»Р°С‚Р° РїРѕРґРїРёСЃРєРё</p>
+            <p class="pricing-card__label" data-i18n="getPayLabel">Оплата подписки</p>
             <div class="pay-grid" id="payGrid">
               <div class="pay-col">
                 <a href="#" id="buyPaypal" class="btn btn--paypal btn--block" target="_blank" rel="noopener noreferrer" data-i18n="buyPaypal">PayPal</a>
-                <button type="button" class="btn btn--ghost btn--block pay-col__qr" id="togglePaypalQr" data-i18n="payPaypalQr" aria-expanded="false" aria-controls="payPaypalPanel">PayPal В· QR</button>
+                <button type="button" class="btn btn--ghost btn--block pay-col__qr" id="togglePaypalQr" data-i18n="payPaypalQr" aria-expanded="false" aria-controls="payPaypalPanel">PayPal · QR</button>
                 <div class="pay-qr-panel" id="payPaypalPanel" hidden>
-                  <p class="pay-qr-panel__hint" data-i18n="payPaypalHint">РЈРєР°Р¶РёС‚Рµ СЃСѓРјРјСѓ 7 900 в‚Ѕ (РјРµСЃСЏС†) РёР»Рё 79 000 в‚Ѕ (РіРѕРґ) РІСЂСѓС‡РЅСѓСЋ. РћС‚СЃРєР°РЅРёСЂСѓР№С‚Рµ QR РІ РїСЂРёР»РѕР¶РµРЅРёРё PayPal. Р’ РєРѕРјРјРµРЅС‚Р°СЂРёРё Рє РїРµСЂРµРІРѕРґСѓ СѓРєР°Р¶РёС‚Рµ e-mail, Р·Р°СЂРµРіРёСЃС‚СЂРёСЂРѕРІР°РЅРЅС‹Р№ РІ MasPlanLot CRM.</p>
+                  <p class="pay-qr-panel__hint" data-i18n="payPaypalHint">Укажите сумму 7 900 ₽ (месяц) или 79 000 ₽ (год) вручную. Отсканируйте QR в приложении PayPal. В комментарии к переводу укажите e-mail, зарегистрированный в MasPlanLot CRM.</p>
                   <div class="pay-qr-panel__code glass" data-qr-code>
                     <div class="pay-qr-loader" aria-hidden="true">
                       <span class="pay-qr-loader__grid"></span>
-                      <span class="pay-qr-loader__text" data-i18n="payQrLoading">Р“РµРЅРµСЂР°С†РёСЏ QRвЂ¦</span>
+                      <span class="pay-qr-loader__text" data-i18n="payQrLoading">Генерация QR…</span>
                     </div>
                     <img class="pay-qr-panel__img" src="assets/img/pay-paypal-qr.png" alt="" width="148" height="148">
                   </div>
                 </div>
               </div>
               <div class="pay-col" id="payTbankCol">
-                <a href="#" id="buyTbank" class="btn btn--tbank btn--block" target="_blank" rel="noopener noreferrer" data-i18n="buyTbank">РљР°СЂС‚РѕР№ В· РЎР‘Рџ</a>
-                <button type="button" class="btn btn--ghost btn--block pay-col__qr" id="toggleTbankQr" data-i18n="payByQr" aria-expanded="false" aria-controls="payTbankPanel">РћРїР»Р°С‚РёС‚СЊ РїРѕ QR</button>
+                <a href="#" id="buyTbank" class="btn btn--tbank btn--block" target="_blank" rel="noopener noreferrer" data-i18n="buyTbank">Картой · СБП</a>
+                <button type="button" class="btn btn--ghost btn--block pay-col__qr" id="toggleTbankQr" data-i18n="payByQr" aria-expanded="false" aria-controls="payTbankPanel">Оплатить по QR</button>
                 <div class="pay-qr-panel" id="payTbankPanel" hidden>
-                  <p class="pay-qr-panel__hint" data-i18n="payTbankHint">РЈРєР°Р¶РёС‚Рµ СЃСѓРјРјСѓ 7 900 в‚Ѕ (РјРµСЃСЏС†) РёР»Рё 79 000 в‚Ѕ (РіРѕРґ) РІСЂСѓС‡РЅСѓСЋ. Р’ РїРѕР»Рµ В«РЎРѕРѕР±С‰РµРЅРёРµВ» РѕР±СЏР·Р°С‚РµР»СЊРЅРѕ СѓРєР°Р¶РёС‚Рµ e-mail, Р·Р°СЂРµРіРёСЃС‚СЂРёСЂРѕРІР°РЅРЅС‹Р№ РІ MasPlanLot CRM.</p>
+                  <p class="pay-qr-panel__hint" data-i18n="payTbankHint">Укажите сумму 7 900 ₽ (месяц) или 79 000 ₽ (год) вручную. В поле «Сообщение» обязательно укажите e-mail, зарегистрированный в MasPlanLot CRM.</p>
                   <div class="pay-qr-panel__code glass" data-qr-code>
                     <div class="pay-qr-loader" aria-hidden="true">
                       <span class="pay-qr-loader__grid"></span>
-                      <span class="pay-qr-loader__text" data-i18n="payQrLoading">Р“РµРЅРµСЂР°С†РёСЏ QRвЂ¦</span>
+                      <span class="pay-qr-loader__text" data-i18n="payQrLoading">Генерация QR…</span>
                     </div>
                     <img class="pay-qr-panel__img" src="assets/img/pay-tbank-qr.png" alt="" width="148" height="148">
                   </div>
-                  <a href="#" id="payTbankLink" class="pay-qr-panel__link" target="_blank" rel="noopener noreferrer" data-i18n="payTbankOpen">РћС‚РєСЂС‹С‚СЊ РѕРїР»Р°С‚Сѓ РІ Р±СЂР°СѓР·РµСЂРµ</a>
+                  <a href="#" id="payTbankLink" class="pay-qr-panel__link" target="_blank" rel="noopener noreferrer" data-i18n="payTbankOpen">Открыть оплату в браузере</a>
                 </div>
               </div>
             </div>
-            <p class="pay-after pay-after--email" data-i18n="payAfterEmailNote">РЈРєР°Р¶РёС‚Рµ СЃСѓРјРјСѓ 7 900 в‚Ѕ (РјРµСЃСЏС†) РёР»Рё 79 000 в‚Ѕ (РіРѕРґ) РІСЂСѓС‡РЅСѓСЋ РїСЂРё РѕРїР»Р°С‚Рµ С‡РµСЂРµР· PayPal РёР»Рё Рў-Р‘Р°РЅРє. Р’ РєРѕРјРјРµРЅС‚Р°СЂРёРё Рє РїР»Р°С‚РµР¶Сѓ РѕР±СЏР·Р°С‚РµР»СЊРЅРѕ СѓРєР°Р¶РёС‚Рµ e-mail, Р·Р°СЂРµРіРёСЃС‚СЂРёСЂРѕРІР°РЅРЅС‹Р№ РІ MasPlanLot CRM.</p>
+            <p class="pay-after pay-after--email" data-i18n="payAfterEmailNote">Укажите сумму 7 900 ₽ (месяц) или 79 000 ₽ (год) вручную при оплате через PayPal или Т-Банк. В комментарии к платежу обязательно укажите e-mail, зарегистрированный в MasPlanLot CRM.</p>
             <p class="pay-after" data-i18n-html="payAfterLicense"></p>
           </div>
 
           <div class="pricing-card__block" data-app-block hidden>
-            <p class="pricing-card__label" data-i18n="webTitle">Р Р°Р±РѕС‚Р°С‚СЊ РІ Р±СЂР°СѓР·РµСЂРµ</p>
+            <p class="pricing-card__label" data-i18n="webTitle">Работать в браузере</p>
             <div class="download-row">
               <a href="#" class="dl-card dl-card--accent glass" data-app-link="/register">
-                <span class="dl-card__os" data-i18n="webRegister">РЎРѕР·РґР°С‚СЊ Р°РєРєР°СѓРЅС‚</span>
-                <span class="dl-card__file" data-i18n="webRegisterSub">РќР°С‡Р°С‚СЊ Р±РµСЃРїР»Р°С‚РЅРѕ</span>
+                <span class="dl-card__os" data-i18n="webRegister">Создать аккаунт</span>
+                <span class="dl-card__file" data-i18n="webRegisterSub">Начать бесплатно</span>
               </a>
               <a href="#" class="dl-card glass" data-app-link="/login">
-                <span class="dl-card__os" data-i18n="webLogin">Р’РѕР№С‚Рё</span>
-                <span class="dl-card__file" data-i18n="webLoginSub">Р›РёС‡РЅС‹Р№ РєР°Р±РёРЅРµС‚</span>
+                <span class="dl-card__os" data-i18n="webLogin">Войти</span>
+                <span class="dl-card__file" data-i18n="webLoginSub">Личный кабинет</span>
               </a>
             </div>
-            <p class="pricing-card__note" data-i18n="webNote">Р›РёС‡РЅС‹Р№ РєР°Р±РёРЅРµС‚ РѕС‚РєСЂС‹РІР°РµС‚СЃСЏ РїСЂСЏРјРѕ РІ Р±СЂР°СѓР·РµСЂРµ. Р”Р°РЅРЅС‹Рµ СЃРёРЅС…СЂРѕРЅРёР·РёСЂСѓСЋС‚СЃСЏ СЃ РїСЂРёР»РѕР¶РµРЅРёРµРј РґР»СЏ Windows.</p>
+            <p class="pricing-card__note" data-i18n="webNote">Личный кабинет открывается прямо в браузере. Данные синхронизируются с приложением для Windows.</p>
           </div>
 
           <div class="pricing-card__block">
             <p class="pricing-card__label">
-              <span data-i18n="downloadTitle">РЎРєР°С‡Р°С‚СЊ</span>
+              <span data-i18n="downloadTitle">Скачать</span>
               <span class="version-tag" data-version>v0.5.0</span>
             </p>
             <div class="download-row">
@@ -220,7 +220,7 @@
                 <span class="dl-card__file">Setup .exe</span>
               </a>
             </div>
-            <p class="pricing-card__note" data-i18n="downloadNote">РЈСЃС‚Р°РЅРѕРІРёС‚Рµ РїСЂРёР»РѕР¶РµРЅРёРµ Рё РІРѕР№РґРёС‚Рµ РІ Р°РєРєР°СѓРЅС‚ вЂ” РїСЂРѕР±РЅС‹Р№ РїРµСЂРёРѕРґ РЅР°С‡РЅС‘С‚СЃСЏ Р°РІС‚РѕРјР°С‚РёС‡РµСЃРєРё.</p>
+            <p class="pricing-card__note" data-i18n="downloadNote">Установите приложение и войдите в аккаунт — пробный период начнётся автоматически.</p>
           </div>
         </article>
       </div>
@@ -229,33 +229,33 @@
     <section class="section section--soft" id="reviews">
       <div class="container">
         <div class="section__head section__head--center">
-          <h2 class="section__title" data-i18n="reviewsTitle">РћС‚Р·С‹РІС‹</h2>
-          <p class="section__sub" data-i18n="reviewsSub">РљРѕРјРїР°РЅРёРё, РєРѕС‚РѕСЂС‹Рµ СѓР¶Рµ РІРµРґСѓС‚ РїСЂРѕРґР°Р¶Рё СѓС‡Р°СЃС‚РєРѕРІ РІ MasPlanLot CRM</p>
+          <h2 class="section__title" data-i18n="reviewsTitle">Отзывы</h2>
+          <p class="section__sub" data-i18n="reviewsSub">Компании, которые уже ведут продажи участков в MasPlanLot CRM</p>
         </div>
 
         <ul class="reviews-grid">
           <li class="review-card glass">
-            <div class="review-card__stars" aria-hidden="true">в…в…в…в…в…</div>
-            <p class="review-card__text" data-i18n="review1Text">В«РќР°РєРѕРЅРµС† РІРёРґРёРј РІРµСЃСЊ РіРµРЅРїР»Р°РЅ РІ РѕРґРЅРѕРј РѕРєРЅРµ: РєР°РєРёРµ Р»РѕС‚С‹ СЃРІРѕР±РѕРґРЅС‹, РіРґРµ Р±СЂРѕРЅСЊ, РєС‚Рѕ РІРµРґС‘С‚ РєР»РёРµРЅС‚Р°. Р СѓРєРѕРІРѕРґРёС‚РµР»СЋ РЅРµ РЅСѓР¶РЅРѕ СЃРѕР±РёСЂР°С‚СЊ РѕС‚С‡С‘С‚С‹ РІСЂСѓС‡РЅСѓСЋ вЂ” РІСЃС‘ РЅР°РіР»СЏРґРЅРѕ.В»</p>
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review1Text">«Наконец видим весь генплан в одном окне: какие лоты свободны, где бронь, кто ведёт клиента. Руководителю не нужно собирать отчёты вручную — всё наглядно.»</p>
             <div class="review-card__author">
-              <p class="review-card__name" data-i18n="review1Name">РђР»РµРєСЃРµР№ Р’РѕСЂРѕРЅРѕРІ</p>
-              <p class="review-card__company" data-i18n="review1Company">Р“СЂРёРЅР›Р°Р№РЅ Р”РµРІРµР»РѕРїРјРµРЅС‚</p>
+              <p class="review-card__name" data-i18n="review1Name">Алексей Воронов</p>
+              <p class="review-card__company" data-i18n="review1Company">ГринЛайн Девелопмент</p>
             </div>
           </li>
           <li class="review-card glass">
-            <div class="review-card__stars" aria-hidden="true">в…в…в…в…в…</div>
-            <p class="review-card__text" data-i18n="review2Text">В«РњРµРЅРµРґР¶РµСЂС‹ РїРµСЂРµСЃС‚Р°Р»Рё С‚РµСЂСЏС‚СЊ Р·Р°СЏРІРєРё РјРµР¶РґСѓ С‡Р°С‚Р°РјРё Рё С‚Р°Р±Р»РёС†Р°РјРё. РљР»РёРµРЅС‚, СѓС‡Р°СЃС‚РѕРє Рё СЌС‚Р°Рї СЃРґРµР»РєРё СЃРІСЏР·Р°РЅС‹ вЂ” РєРѕРјР°РЅРґР° СЂР°Р±РѕС‚Р°РµС‚ СЃРёРЅС…СЂРѕРЅРЅРѕ, РґР°Р¶Рµ РєРѕРіРґР° РєС‚Рѕ-С‚Рѕ РІ РїРѕР»Рµ.В»</p>
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review2Text">«Менеджеры перестали терять заявки между чатами и таблицами. Клиент, участок и этап сделки связаны — команда работает синхронно, даже когда кто-то в поле.»</p>
             <div class="review-card__author">
-              <p class="review-card__name" data-i18n="review2Name">РњР°СЂРёРЅР° РљРѕР·Р»РѕРІР°</p>
-              <p class="review-card__company" data-i18n="review2Company">Р—РµРјРµР»СЊРЅС‹Р№ Р”РѕРј</p>
+              <p class="review-card__name" data-i18n="review2Name">Марина Козлова</p>
+              <p class="review-card__company" data-i18n="review2Company">Земельный Дом</p>
             </div>
           </li>
           <li class="review-card glass">
-            <div class="review-card__stars" aria-hidden="true">в…в…в…в…в…</div>
-            <p class="review-card__text" data-i18n="review3Text">В«Р—Р°РјРµРЅРёР»Рё Excel Рё PDF РіРµРЅРїР»Р°РЅР° РЅР° РѕРґРЅСѓ СЃРёСЃС‚РµРјСѓ. Р’РёС‚СЂРёРЅР° РїРѕСЃС‘Р»РєР° Рё CRM РІРјРµСЃС‚Рµ вЂ” РїРѕРєСѓРїР°С‚РµР»Рё РѕСЃС‚Р°РІР»СЏСЋС‚ Р·Р°СЏРІРєРё, Р° РјС‹ СЃСЂР°Р·Сѓ РІРёРґРёРј РёС… РІ РєР°СЂС‚РѕС‡РєРµ Р»РѕС‚Р°. РћС‡РµРЅСЊ РґРѕРІРѕР»СЊРЅС‹.В»</p>
+            <div class="review-card__stars" aria-hidden="true">★★★★★</div>
+            <p class="review-card__text" data-i18n="review3Text">«Заменили Excel и PDF генплана на одну систему. Витрина посёлка и CRM вместе — покупатели оставляют заявки, а мы сразу видим их в карточке лота. Очень довольны.»</p>
             <div class="review-card__author">
-              <p class="review-card__name" data-i18n="review3Name">Р”РјРёС‚СЂРёР№ Р›РµР±РµРґРµРІ</p>
-              <p class="review-card__company" data-i18n="review3Company">РЎРѕСЃРЅРѕРІС‹Р№ Р‘РµСЂРµРі</p>
+              <p class="review-card__name" data-i18n="review3Name">Дмитрий Лебедев</p>
+              <p class="review-card__company" data-i18n="review3Company">Сосновый Берег</p>
             </div>
           </li>
         </ul>
@@ -265,8 +265,8 @@
     <section class="section" id="support">
       <div class="container">
         <div class="section__head section__head--center">
-          <h2 class="section__title" data-i18n="supportTitle">РџРѕРґРґРµСЂР¶РєР°</h2>
-          <p class="section__sub" data-i18n="supportSub">Р’РѕРїСЂРѕСЃ РїРѕ Р»РёС†РµРЅР·РёРё, РѕРїР»Р°С‚Рµ РёР»Рё СЂР°Р±РѕС‚Рµ СЃРёСЃС‚РµРјС‹ вЂ” РЅР°РїРёС€РёС‚Рµ РЅР°Рј, РѕС‚РІРµС‚РёРј РІ Р±Р»РёР¶Р°Р№С€РµРµ РІСЂРµРјСЏ</p>
+          <h2 class="section__title" data-i18n="supportTitle">Поддержка</h2>
+          <p class="section__sub" data-i18n="supportSub">Вопрос по лицензии, оплате или работе системы — напишите нам, ответим в ближайшее время</p>
         </div>
 
         <form
@@ -287,17 +287,17 @@
               <input type="email" id="supportEmail" name="email" autocomplete="email" required placeholder="you@company.com" data-i18n-placeholder="supportEmailPlaceholder">
             </div>
             <div class="support-form__field">
-              <label for="supportSubject" data-i18n="supportSubjectLabel">РўРµРјР°</label>
+              <label for="supportSubject" data-i18n="supportSubjectLabel">Тема</label>
               <input type="text" id="supportSubject" name="topic" required data-i18n-placeholder="supportSubjectPlaceholder">
             </div>
             <div class="support-form__field support-form__field--full">
-              <label for="supportMessage" data-i18n="supportMessageLabel">РЎРѕРѕР±С‰РµРЅРёРµ</label>
+              <label for="supportMessage" data-i18n="supportMessageLabel">Сообщение</label>
               <textarea id="supportMessage" name="message" rows="5" required data-i18n-placeholder="supportMessagePlaceholder"></textarea>
             </div>
           </div>
           <p class="support-form__error" id="supportError" hidden></p>
-          <p class="support-form__success" id="supportSuccess" hidden data-i18n="supportSuccess">РЎРѕРѕР±С‰РµРЅРёРµ РѕС‚РїСЂР°РІР»РµРЅРѕ вЂ” РјС‹ РѕС‚РІРµС‚РёРј РЅР° СѓРєР°Р·Р°РЅРЅС‹Р№ e-mail.</p>
-          <button type="submit" class="btn btn--primary" id="supportSubmit" data-i18n="supportSend">РћС‚РїСЂР°РІРёС‚СЊ</button>
+          <p class="support-form__success" id="supportSuccess" hidden data-i18n="supportSuccess">Сообщение отправлено — мы ответим на указанный e-mail.</p>
+          <button type="submit" class="btn btn--primary" id="supportSubmit" data-i18n="supportSend">Отправить</button>
         </form>
       </div>
     </section>
@@ -305,9 +305,9 @@
 
   <footer class="footer">
     <div class="container footer__inner">
-      <span>В© <span id="year"></span> MasPlanLot CRM</span>
+      <span>© <span id="year"></span> MasPlanLot CRM</span>
       <span class="footer__visits" id="visitCounter" hidden>
-        <span data-i18n="visitsLabel">РџРѕСЃРµС‰РµРЅРёР№</span>: <strong id="visitCount">вЂ”</strong>
+        <span data-i18n="visitsLabel">Посещений</span>: <strong id="visitCount">—</strong>
       </span>
     </div>
   </footer>
