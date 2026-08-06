@@ -1,23 +1,26 @@
 /* MasPlanLot — premium landing */
 
 :root {
-  --accent: #0071e3;
-  --accent-hover: #0077ed;
-  --ink: #1d1d1f;
-  --muted: #6e6e73;
-  --muted-light: #86868b;
-  --bg: #fbfbfd;
-  --bg-soft: #f5f5f7;
+  /* MasPlanLot M-brand 2026 — rollback: node scripts/design-switch.js legacy */
+  --brand-dark: #0F2E2B;
+  --accent: #1D8954;
+  --accent-hover: #18764a;
+  --accent-mint: #A7F3D0;
+  --ink: #0F2E2B;
+  --muted: #6B7280;
+  --muted-light: #9CA3AF;
+  --bg: #F3F6F5;
+  --bg-soft: #E8EEEC;
   --white: #ffffff;
-  --glass: rgba(255, 255, 255, 0.72);
-  --glass-strong: rgba(255, 255, 255, 0.88);
-  --glass-border: rgba(255, 255, 255, 0.65);
-  --line: rgba(0, 0, 0, 0.06);
-  --shadow-sm: 0 2px 16px rgba(0, 0, 0, 0.04);
-  --shadow-md: 0 12px 40px rgba(0, 0, 0, 0.08);
-  --shadow-lg: 0 24px 80px rgba(0, 0, 0, 0.12);
-  --radius: 20px;
-  --radius-sm: 14px;
+  --glass: rgba(255, 255, 255, 0.78);
+  --glass-strong: rgba(255, 255, 255, 0.92);
+  --glass-border: rgba(15, 46, 43, 0.08);
+  --line: rgba(15, 46, 43, 0.08);
+  --shadow-sm: 0 2px 16px rgba(15, 46, 43, 0.05);
+  --shadow-md: 0 12px 40px rgba(15, 46, 43, 0.09);
+  --shadow-lg: 0 24px 80px rgba(15, 46, 43, 0.14);
+  --radius: 16px;
+  --radius-sm: 12px;
   --max: 1080px;
   --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
 }
